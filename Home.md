@@ -1,12 +1,11 @@
 
-renren-fast是一个轻量级的Spring Boot2.1快速开发平台，其设计目标是开发迅速、学习简单、轻量级、易扩展；使用Spring Boot、Shiro、MyBatis、Redis、Bootstrap、Vue2.x等框架，包含：管理员列表、角色管理、菜单管理、定时任务、参数管理、代码生成器、日志管理、云存储、API模块(APP接口开发利器)、前后端分离等。
+EGBoot是一个轻量级的企业快速开发平台，其设计目标是开发迅速、学习简单、轻量级、易扩展。
+包含：管理员列表、角色管理、菜单管理、定时任务、参数管理、代码生成器、日志管理、云存储、API模块(APP接口开发利器)、前后端分离等。
 
-项目说明
+框架说明
 
-renren-fast是一个轻量级的，前后端分离的Java快速开发平台，能快速开发项目并交付【接私活利器】
+是一个轻量级的，前后端分离的Java快速开发平台，能快速开发项目并交付。
 支持MySQL、Oracle、SQL Server、PostgreSQL等主流数据库
-前端地址：https://gitee.com/renrenio/renren-fast-vue
-代码生成器：https://gitee.com/renrenio/renren-generator
 
 具有如下特点
 
