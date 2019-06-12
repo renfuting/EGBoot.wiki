@@ -22,25 +22,25 @@ EGBoot是一个轻量级的企业快速开发平台，其设计目标是开发�
 
 项目结构
 
-_renren-fast_
-_├─db  项目SQL语句_
-_│_
-_├─common 公共模块_
-_│  ├─aspect 系统日志_
-_│  ├─exception 异常处理_
-_│  ├─validator 后台校验_
-_│  └─xss XSS过滤_
-_│ _
-_├─config 配置信息_
-_│ _
-_├─modules 功能模块_
-_│  ├─app API接口模块(APP调用)_
-_│  ├─job 定时任务模块_
-_│  ├─oss 文件服务模块_
-_│  └─sys 权限模块_
-_│ _
-_├─RenrenApplication 项目启动类_
-_│  _
-_├──resources _
-_│  ├─mapper SQL对应的XML文件_
-_│  └─static 静态资源_
+* 1. _renren-fast_
+* 1. _├─db  项目SQL语句_
+* 1. _│_
+* 1. _├─common 公共模块_
+* 1. _│  ├─aspect 系统日志_
+* 1. _│  ├─exception 异常处理_
+* 1. _│  ├─validator 后台校验_
+* 1. _│  └─xss XSS过滤_
+* 1. _│ _
+* 1. _├─config 配置信息_
+* 1. _│ _
+* 1. _├─modules 功能模块_
+* 1. _│  ├─app API接口模块(APP调用)_
+* 1. _│  ├─job 定时任务模块_
+* 1. _│  ├─oss 文件服务模块_
+* 1. _│  └─sys 权限模块_
+* 1. _│ _
+* 1. _├─RenrenApplication 项目启动类_
+* 1. _│  _
+* 1. _├──resources _
+* 1. _│  ├─mapper SQL对应的XML文件_
+* 1. _│  └─static 静态资源_
